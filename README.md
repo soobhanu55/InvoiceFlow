@@ -2,6 +2,8 @@
 
 A 6-node LangGraph agent that ingests invoices (PDF/image), extracts and validates their data, reconciles against purchase orders in a mock ERP via real MCP tool calls, and routes anything uncertain to a human reviewer.
 
+**Why now.** Germany has required every business to be able to *receive* structured e-invoices (EN 16931: XRechnung, ZUGFeRD) since 1 January 2025, and *issuing* them becomes mandatory on 1 January 2027 for companies above EUR 800,000 turnover and on 1 January 2028 for everyone else ([overview](https://www.cleartax.com/de/en/b2b-e-invoicing-germany); check the BMF guidance for your case). Structured invoices are the easy path. The long tail does not go away: PDFs and scans from small vendors, foreign suppliers and older systems. That tail is what this agent handles: it reads unstructured invoices, checks them against purchase orders, and sends anything doubtful to a person. It does not parse XRechnung or ZUGFeRD XML.
+
 ![Test harness, terminal recording](docs/demo.gif)
 ![Human review dashboard walkthrough](docs/demo_ui.gif)
 
