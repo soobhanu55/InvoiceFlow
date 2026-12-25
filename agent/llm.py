@@ -42,7 +42,7 @@ unambiguous the source text was."""
 
 
 def _has_real_llm() -> bool:
-    return bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("OPENAI_API_KEY"))
+    return any(os.environ.get(k) for k in ("ANTHROPIC_API_KEY", "OPENAI_API_KEY", "AZURE_OPENAI_ENDPOINT"))
 
 
 @lru_cache(maxsize=1)
@@ -59,6 +59,13 @@ def _chain() -> list[tuple[str, object]]:
 
         name = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
         chain.append((name, ChatOpenAI(model=name, temperature=0)))
+    if os.environ.get("AZURE_OPENAI_ENDPOINT"):  # signs in with the app's managed identity (or your `az login`), so there is no key
+        from azure.identity import DefaultAzureCredential, get_bearer_token_provider
+        from langchain_openai import AzureChatOpenAI
+
+        name = os.environ.get("AZURE_OPENAI_DEPLOYMENT", "gpt-4.1-mini")
+        token = get_bearer_token_provider(DefaultAzureCredential(), "https://cognitiveservices.azure.com/.default")
+        chain.append((name, AzureChatOpenAI(azure_deployment=name, api_version="2024-10-21", azure_ad_token_provider=token, temperature=0, max_tokens=2000)))
     return chain
 
 

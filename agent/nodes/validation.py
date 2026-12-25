@@ -60,6 +60,16 @@ async def validation_node(state: InvoiceState) -> dict:
             )
         )
 
+    # A ZUGFeRD file holds the invoice twice. The XML is what software books, the page is what a person approves.
+    if state.get("source_format", "").startswith("ZUGFeRD"):
+        hidden = security.ungrounded_fields(
+            state.get("visible_text", ""), {"invoice_number": extracted.invoice_number, "total": extracted.total}
+        )
+        if hidden:
+            issues.append(
+                _issue("HYBRID_MISMATCH", f"The embedded XML and the visible page disagree or the page does not show: {', '.join(hidden)}")
+            )
+
     if state.get("doc_type") not in ("invoice",):
         issues.append(
             _issue(
@@ -80,7 +90,7 @@ async def validation_node(state: InvoiceState) -> dict:
 
     # Line items sum vs subtotal
     if extracted.line_items and extracted.subtotal is not None:
-        computed_subtotal = round(sum(li.line_total for li in extracted.line_items), 2)
+        computed_subtotal = round(sum(li.line_total for li in extracted.line_items) + extracted.adjustments, 2)
         if abs(computed_subtotal - extracted.subtotal) > EPSILON:
             issues.append(
                 _issue(
@@ -141,6 +151,10 @@ async def validation_node(state: InvoiceState) -> dict:
                     "PO_NOT_FOUND",
                     f"PO number '{extracted.po_number}' does not exist in the ERP/order system",
                 )
+            )
+        elif po_lookup.get("currency") and po_lookup["currency"] != extracted.currency:
+            issues.append(
+                _issue("CURRENCY_MISMATCH", f"Invoice is in {extracted.currency} but PO '{extracted.po_number}' is in {po_lookup['currency']}")
             )
         elif po_lookup.get("status") == "closed":
             issues.append(

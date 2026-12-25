@@ -1,0 +1,136 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+/Names 11 0 R
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1005
+>>
+stream
+GatU2bAQ$!']%q&m\Wkpe^Jf)B,LtH;"LW9FA]:t@01>NWVgEE^:r2G!o)@QZpqq'B[3#embBf@"r)Qgr-sM&H5$'o_16Nm49C^7_W2U>P9[pi@n$P4_Jl?%BLT$6al4^<UsBM?IJd,H&T3h&-mT9D:QJ+7%a5W?SF-Z&S@u#+.2]t2"Hs+OYCeqHZOI<jhY9+U>dVEM\;Y$$-SY?&PLED@fD$1r^/<:9#?tB)`,B![WVq^f?l:WLO(jm_;`*]g1RN2nUYHai=6jLcUjlW)&%9CMj3/IfD\E38"%Kb\WJ[H(U)NL636"R5K()f`g/dKYP@G1;>lG%IK(NIh`\*hdH*\\(#,Co$_g%1]8a,jX)=N=Fb2QAsWM.)PZ<<dM+f,]QqIjjl<5Z_s4Y5VU?DMQ^74r:pnQ352d8gV/W^_4roIQ8%,O\H?</[c%OQFlF7/86''V_UT9G,8NVd+^RQEld9`3"'\ec1l69)%_uj-5#*;GujA/uCtXeLFfhn;h^lZ=11<<n,52Eq,<N[mu/Cp#5<ZE`f&.6*);NPcW6%-!C$(<p_8dRE"TbgUOJ)h-K9@-'ej;LY]IbiS"<q9&e%joKa=4h!.u#_R(>Z.(5R_=]6:]nZ&aPj;qT9EgLpA>As^;]S-#sC^&j)R_Dctc>+g!r3$(M]-$eDY8"AO_5Ubu4't37Km4H@+:He@7s23c;Wp0S/']DA`(JdObj8t73rmhZK!H^dOkfEDT`"pm[6G^k^(:)CY9T\Jq_\ZIG(MlB@8F`.FTQbY#1MTeIa?jBUn\Jj'#XW.Ol'S?i*d;#51cf098[K$3@94b?o1#3]TFB>NN*?)Xin$CXP'DW%F@KW!EOhmD"Y[TGfSO46?40E6+4U;c!:CpId43kM7/+g.TS=tfc1,C5J/F&"gA?UV+ZFhgU`0VrMZIm^/(!0(9Cq)d8[JDGk7Xs9DFQU\XE[.XI$2EZe6[4&/b,dDXdou$Puc-EJrNL@4^I/A<j"LkV')W:pL~>
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220261225012101\05301\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261225012101\05301\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (untitled)
+/Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Type /EmbeddedFile
+/Length 4739
+>>
+stream
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100" xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100" xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100">
+<rsm:ExchangedDocumentContext><ram:GuidelineSpecifiedDocumentContextParameter><ram:ID>urn:cen.eu:en16931:2017</ram:ID></ram:GuidelineSpecifiedDocumentContextParameter></rsm:ExchangedDocumentContext>
+<rsm:ExchangedDocument><ram:ID>LI-90412</ram:ID><ram:TypeCode>380</ram:TypeCode><ram:IssueDateTime><udt:DateTimeString format="102">20261215</udt:DateTimeString></ram:IssueDateTime></rsm:ExchangedDocument>
+<rsm:SupplyChainTradeTransaction><ram:IncludedSupplyChainTradeLineItem><ram:AssociatedDocumentLineDocument><ram:LineID>1</ram:LineID></ram:AssociatedDocumentLineDocument><ram:SpecifiedTradeProduct><ram:SellerAssignedID>LI-DOCK-USBC</ram:SellerAssignedID><ram:Name>USB-C-Dockingstation</ram:Name></ram:SpecifiedTradeProduct><ram:SpecifiedLineTradeAgreement><ram:NetPriceProductTradePrice><ram:ChargeAmount>119.00</ram:ChargeAmount></ram:NetPriceProductTradePrice></ram:SpecifiedLineTradeAgreement><ram:SpecifiedLineTradeDelivery><ram:BilledQuantity unitCode="H87">12</ram:BilledQuantity></ram:SpecifiedLineTradeDelivery><ram:SpecifiedLineTradeSettlement><ram:ApplicableTradeTax><ram:TypeCode>VAT</ram:TypeCode><ram:CategoryCode>S</ram:CategoryCode><ram:RateApplicablePercent>19</ram:RateApplicablePercent></ram:ApplicableTradeTax><ram:SpecifiedTradeSettlementLineMonetarySummation><ram:LineTotalAmount>1428.00</ram:LineTotalAmount></ram:SpecifiedTradeSettlementLineMonetarySummation></ram:SpecifiedLineTradeSettlement></ram:IncludedSupplyChainTradeLineItem><ram:IncludedSupplyChainTradeLineItem><ram:AssociatedDocumentLineDocument><ram:LineID>2</ram:LineID></ram:AssociatedDocumentLineDocument><ram:SpecifiedTradeProduct><ram:SellerAssignedID>LI-SERVICE-H</ram:SellerAssignedID><ram:Name>Einrichtung vor Ort (Stunde)</ram:Name></ram:SpecifiedTradeProduct><ram:SpecifiedLineTradeAgreement><ram:NetPriceProductTradePrice><ram:ChargeAmount>95.00</ram:ChargeAmount></ram:NetPriceProductTradePrice></ram:SpecifiedLineTradeAgreement><ram:SpecifiedLineTradeDelivery><ram:BilledQuantity unitCode="H87">8</ram:BilledQuantity></ram:SpecifiedLineTradeDelivery><ram:SpecifiedLineTradeSettlement><ram:ApplicableTradeTax><ram:TypeCode>VAT</ram:TypeCode><ram:CategoryCode>S</ram:CategoryCode><ram:RateApplicablePercent>19</ram:RateApplicablePercent></ram:ApplicableTradeTax><ram:SpecifiedTradeSettlementLineMonetarySummation><ram:LineTotalAmount>760.00</ram:LineTotalAmount></ram:SpecifiedTradeSettlementLineMonetarySummation></ram:SpecifiedLineTradeSettlement></ram:IncludedSupplyChainTradeLineItem><ram:ApplicableHeaderTradeAgreement><ram:SellerTradeParty><ram:Name>Lausitz IT-Systemhaus GmbH</ram:Name><ram:PostalTradeAddress><ram:PostcodeCode>02977</ram:PostcodeCode><ram:LineOne>Bahnhofstra√üe 21</ram:LineOne><ram:CityName>Hoyerswerda</ram:CityName><ram:CountryID>DE</ram:CountryID></ram:PostalTradeAddress><ram:SpecifiedTaxRegistration><ram:ID schemeID="VA">DE100000007</ram:ID></ram:SpecifiedTaxRegistration></ram:SellerTradeParty><ram:BuyerTradeParty><ram:Name>Musterwerk Maschinenbau GmbH</ram:Name><ram:PostalTradeAddress><ram:PostcodeCode>03046</ram:PostcodeCode><ram:LineOne>Industriestra√üe 12</ram:LineOne><ram:CityName>Cottbus</ram:CityName><ram:CountryID>DE</ram:CountryID></ram:PostalTradeAddress></ram:BuyerTradeParty><ram:BuyerOrderReferencedDocument><ram:IssuerAssignedID>PO-2002</ram:IssuerAssignedID></ram:BuyerOrderReferencedDocument></ram:ApplicableHeaderTradeAgreement><ram:ApplicableHeaderTradeDelivery/>
+<ram:ApplicableHeaderTradeSettlement><ram:InvoiceCurrencyCode>EUR</ram:InvoiceCurrencyCode><ram:ApplicableTradeTax><ram:CalculatedAmount>415.72</ram:CalculatedAmount><ram:TypeCode>VAT</ram:TypeCode><ram:BasisAmount>2188.00</ram:BasisAmount><ram:CategoryCode>S</ram:CategoryCode><ram:RateApplicablePercent>19</ram:RateApplicablePercent></ram:ApplicableTradeTax><ram:SpecifiedTradePaymentTerms><ram:DueDateDateTime><udt:DateTimeString format="102">20270114</udt:DateTimeString></ram:DueDateDateTime></ram:SpecifiedTradePaymentTerms><ram:SpecifiedTradeSettlementHeaderMonetarySummation><ram:LineTotalAmount>2188.00</ram:LineTotalAmount><ram:TaxBasisTotalAmount>2188.00</ram:TaxBasisTotalAmount><ram:TaxTotalAmount currencyID="EUR">415.72</ram:TaxTotalAmount><ram:GrandTotalAmount>2603.72</ram:GrandTotalAmount><ram:DuePayableAmount>2603.72</ram:DuePayableAmount></ram:SpecifiedTradeSettlementHeaderMonetarySummation></ram:ApplicableHeaderTradeSettlement></rsm:SupplyChainTradeTransaction></rsm:CrossIndustryInvoice>
+endstream
+endobj
+10 0 obj
+<<
+/Type /Filespec
+/F (factur\055x\056xml)
+/EF <<
+/F 9 0 R
+>>
+>>
+endobj
+11 0 obj
+<<
+/EmbeddedFiles 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Names [ (factur\055x\056xml) 10 0 R ]
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000097 00000 n 
+0000000156 00000 n 
+0000000355 00000 n 
+0000001452 00000 n 
+0000001493 00000 n 
+0000001600 00000 n 
+0000001712 00000 n 
+0000002001 00000 n 
+0000006812 00000 n 
+0000006893 00000 n 
+0000006937 00000 n 
+trailer
+<<
+/Size 13
+/Root 1 0 R
+/Info 8 0 R
+/ID [ <480c1dafc82c7b2098b076096bc85179> <480c1dafc82c7b2098b076096bc85179> ]
+>>
+startxref
+6998
+%%EOF

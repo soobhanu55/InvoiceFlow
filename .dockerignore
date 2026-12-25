@@ -8,3 +8,7 @@ data/*.db
 data/*.sqlite
 data/*.sqlite-journal
 .streamlit/
+web/
+deploy/
+docs/
+tests/

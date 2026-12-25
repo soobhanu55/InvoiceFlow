@@ -1,0 +1,1 @@
+Official test invoices from the [XRechnung test suite](https://github.com/itplr-kosit/xrechnung-testsuite) 2026-08-31 by KoSIT, Apache License 2.0, unchanged. Files above 200 KB (with large attachments) are left out.

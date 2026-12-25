@@ -54,6 +54,8 @@ VENDORS = [
     ("V003", "Summit Logistics Inc", "TAX-SL-003", "active"),
     ("V004", "Northwind Paper Co", "TAX-NW-004", "active"),
     ("V005", "Legacy Tools Ltd", "TAX-LT-005", "inactive"),
+    ("V006", "Spreewald Bürotechnik GmbH", "DE100000006", "active"),
+    ("V007", "Lausitz IT-Systemhaus GmbH", "DE100000007", "active"),
 ]
 
 PURCHASE_ORDERS = [
@@ -63,6 +65,9 @@ PURCHASE_ORDERS = [
     ("PO-1004", "V004", "open", "USD"),
     ("PO-1005", "V001", "open", "USD"),
     ("PO-1006", "V002", "closed", "USD"),
+    ("PO-2001", "V006", "open", "EUR"),
+    ("PO-2002", "V007", "open", "EUR"),
+    ("PO-2003", "V006", "open", "EUR"),
 ]
 
 PO_LINE_ITEMS = [
@@ -74,6 +79,11 @@ PO_LINE_ITEMS = [
     ("PO-1004", "SKU-PAPER-500", "Cardstock Ream (250 sheets)", 50, 6.10),
     ("PO-1005", "SKU-CHAIR-ERG", "Ergonomic Office Chair", 4, 175.00),
     ("PO-1006", "SKU-LAP-14", "14in Business Laptop", 3, 899.00),
+    ("PO-2001", "SB-TISCH-160", "Schreibtisch höhenverstellbar 160 cm", 6, 429.00),
+    ("PO-2001", "SB-LAMPE-LED", "LED-Schreibtischlampe", 6, 39.50),
+    ("PO-2002", "LI-DOCK-USBC", "USB-C-Dockingstation", 12, 119.00),
+    ("PO-2002", "LI-SERVICE-H", "Einrichtung vor Ort (Stunde)", 8, 95.00),
+    ("PO-2003", "SB-STUHL-PRO", "Bürostuhl Pro", 10, 249.00),
 ]
 
 CATALOG_ITEMS = [
@@ -85,6 +95,11 @@ CATALOG_ITEMS = [
     ("SKU-PAPER-500", "Cardstock Ream (250 sheets)", 6.10, "V004"),
     ("SKU-CHAIR-ERG", "Ergonomic Office Chair", 175.00, "V001"),
     ("SKU-LAP-14", "14in Business Laptop", 899.00, "V002"),
+    ("SB-TISCH-160", "Schreibtisch höhenverstellbar 160 cm", 429.00, "V006"),
+    ("SB-LAMPE-LED", "LED-Schreibtischlampe", 39.50, "V006"),
+    ("LI-DOCK-USBC", "USB-C-Dockingstation", 119.00, "V007"),
+    ("LI-SERVICE-H", "Einrichtung vor Ort (Stunde)", 95.00, "V007"),
+    ("SB-STUHL-PRO", "Bürostuhl Pro", 249.00, "V006"),
 ]
 
 
