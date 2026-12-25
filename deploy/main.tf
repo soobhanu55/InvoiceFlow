@@ -54,7 +54,7 @@ resource "azurerm_cognitive_deployment" "model" {
   }
   sku {
     name     = "GlobalStandard"
-    capacity = 20 # thousand tokens per minute
+    capacity = 10 # thousand tokens per minute
   }
 }
 

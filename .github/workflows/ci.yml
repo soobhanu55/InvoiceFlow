@@ -64,7 +64,7 @@ jobs:
       - name: The container approves the clean sample and stops at the manipulated one
         run: |
           docker run -d --name api -p 8000:8000 ghcr.io/soobhanu55/invoiceflow-live:${{ github.sha }}
-          curl -fsS --retry 20 --retry-connrefused --retry-delay 1 localhost:8000/health
+          curl -fsS --retry 20 --retry-all-errors --retry-delay 1 localhost:8000/health
           curl -fsS -X POST localhost:8000/runs/sample/desks | tee /dev/stderr | grep -q '"status": "auto_approved"'
           curl -fsS -X POST localhost:8000/runs/sample/chairs | grep -q HYBRID_MISMATCH
           curl -fsS -X POST localhost:8000/runs/sample/scan | grep -q '"step": "extraction"'

@@ -60,7 +60,7 @@ class Limit:
 
 
 per_visitor = Limit(30, 600)
-model_budget = Limit(int(os.environ.get("MODEL_RUNS_PER_DAY", 300)), 86_400)
+model_budget = Limit(int(os.environ.get("MODEL_RUNS_PER_DAY", 100)), 86_400)
 
 
 @asynccontextmanager

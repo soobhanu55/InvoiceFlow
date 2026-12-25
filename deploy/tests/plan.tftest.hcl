@@ -16,7 +16,7 @@ run "cheap_and_keyless" {
     error_message = "The API must sleep when idle, and limits only work with one replica."
   }
   assert {
-    condition     = azurerm_cognitive_deployment.model.sku[0].capacity <= 20
+    condition     = azurerm_cognitive_deployment.model.sku[0].capacity <= 10
     error_message = "The model's rate limit is the last guard against a surprise bill."
   }
 }
