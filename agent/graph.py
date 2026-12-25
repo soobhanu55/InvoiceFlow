@@ -1,6 +1,7 @@
 """6-node LangGraph pipeline wiring.
 
 intake -> classification -> extraction -> validation -> matching -> human_review -> END
+   └──────── structured e-invoice (XML) ────────^
 
 `human_review` may call `interrupt()`, which pauses the graph mid-node;
 the caller must supply a checkpointer (see agent/api.py) so the paused
@@ -32,7 +33,8 @@ def build_graph(checkpointer=None):
     graph.add_node("human_review", traced_node("human_review")(human_review_node))
 
     graph.set_entry_point("intake")
-    graph.add_edge("intake", "classification")
+    # A structured e-invoice arrives with every field filled in: there is nothing for the model to read.
+    graph.add_conditional_edges("intake", lambda s: "validation" if s.get("source_format") else "classification", ["classification", "validation"])
     graph.add_edge("classification", "extraction")
     graph.add_edge("extraction", "validation")
     graph.add_edge("validation", "matching")

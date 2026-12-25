@@ -1,0 +1,136 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+/Names 11 0 R
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 902
+>>
+stream
+Gat=*gMY_1&:N^lk+trpQ0lk']oSj1(F_:oH)Z%n_ZnoKVXd0<q"h-&!o')1`(7>Dg2lE#fpPtSW;C$%IRsN/55_u]5R.3<THF=6HPlV^+pF]A5T!"o3=r3ioK:3\K@E1MVMXIR&#>>@BrN'f1(19%K:7o'lAC_O4el6%?#W4uCYTQt$%/BEbH-+&iWY;'>`3E(fU#SV]tmDUhYmNT0DH?k.&PdpU&/u,G'TH9%8+;4TMch_?3No`(KiHT>[%anB9%gh`YdK4.`0Q06+L9m9oIudi\;Zs2+G0*<)XXi$0lmK_@UKoS?Q=2au&I0..b;fml#NFLEM(L7B'!K-`,imLI%sC_d0im**He_#pMG?<K5q$;k`.D\gYENDaWePBUqXh(0l%2QrJiCVTV(RPJh'=0(o=4d$-6CWiAKI*=WltC5@i.fug\g;76af1-&!pkK9>s_O>kN#r5Cm4'S"-#F^c:/fVi<YcDM*=fH/a4[1s=-pLq!i!5;.3>Wm"UEp%MoVoreMGUC%d`5Uok$n;<6@.qloStp?OgQ;o0m'4)cs10OoOd._Y!Cgr4gH"Gou5`k-O_`NAK1>Ne"uF:#V(WXg=sYF]!8N0L/He<P#N(d%!KV#2K.kA28(@rDL0o(cn.9Za`di7^D=_/5>FF!Pd+89:Arl5rU>+'oRX&;aDTer7Ce<73Er,[<Z**kC.",TYa%dhKP>@:_Yg4-!6-7R@Y^Ne@H\<cPO@DZ'n1erd2'\^llJnP[N`A!g_T8"YuQEeQK1?:E<E&E)5-eKWh'>jV@q7o$I+'DrN5t1q_+Wn5Vu#LC`Xk@2L?:e-79f&4<h1S^P-7;W'1N[?LY=Vrs;_G(hBjWV%t]$9t;Ng2nFBY[l:FpTH'sNI/@sEaAlgC6@lt&Aj6sq~>
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220261225012101\05301\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261225012101\05301\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (untitled)
+/Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Type /EmbeddedFile
+/Length 3704
+>>
+stream
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100" xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100" xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100">
+<rsm:ExchangedDocumentContext><ram:GuidelineSpecifiedDocumentContextParameter><ram:ID>urn:cen.eu:en16931:2017</ram:ID></ram:GuidelineSpecifiedDocumentContextParameter></rsm:ExchangedDocumentContext>
+<rsm:ExchangedDocument><ram:ID>SB-2026-1201</ram:ID><ram:TypeCode>380</ram:TypeCode><ram:IssueDateTime><udt:DateTimeString format="102">20261217</udt:DateTimeString></ram:IssueDateTime></rsm:ExchangedDocument>
+<rsm:SupplyChainTradeTransaction><ram:IncludedSupplyChainTradeLineItem><ram:AssociatedDocumentLineDocument><ram:LineID>1</ram:LineID></ram:AssociatedDocumentLineDocument><ram:SpecifiedTradeProduct><ram:SellerAssignedID>SB-STUHL-PRO</ram:SellerAssignedID><ram:Name>B√ºrostuhl Pro</ram:Name></ram:SpecifiedTradeProduct><ram:SpecifiedLineTradeAgreement><ram:NetPriceProductTradePrice><ram:ChargeAmount>249.00</ram:ChargeAmount></ram:NetPriceProductTradePrice></ram:SpecifiedLineTradeAgreement><ram:SpecifiedLineTradeDelivery><ram:BilledQuantity unitCode="H87">20</ram:BilledQuantity></ram:SpecifiedLineTradeDelivery><ram:SpecifiedLineTradeSettlement><ram:ApplicableTradeTax><ram:TypeCode>VAT</ram:TypeCode><ram:CategoryCode>S</ram:CategoryCode><ram:RateApplicablePercent>19</ram:RateApplicablePercent></ram:ApplicableTradeTax><ram:SpecifiedTradeSettlementLineMonetarySummation><ram:LineTotalAmount>4980.00</ram:LineTotalAmount></ram:SpecifiedTradeSettlementLineMonetarySummation></ram:SpecifiedLineTradeSettlement></ram:IncludedSupplyChainTradeLineItem><ram:ApplicableHeaderTradeAgreement><ram:SellerTradeParty><ram:Name>Spreewald B√ºrotechnik GmbH</ram:Name><ram:PostalTradeAddress><ram:PostcodeCode>03222</ram:PostcodeCode><ram:LineOne>Dammstra√üe 4</ram:LineOne><ram:CityName>L√ºbbenau</ram:CityName><ram:CountryID>DE</ram:CountryID></ram:PostalTradeAddress><ram:SpecifiedTaxRegistration><ram:ID schemeID="VA">DE100000006</ram:ID></ram:SpecifiedTaxRegistration></ram:SellerTradeParty><ram:BuyerTradeParty><ram:Name>Musterwerk Maschinenbau GmbH</ram:Name><ram:PostalTradeAddress><ram:PostcodeCode>03046</ram:PostcodeCode><ram:LineOne>Industriestra√üe 12</ram:LineOne><ram:CityName>Cottbus</ram:CityName><ram:CountryID>DE</ram:CountryID></ram:PostalTradeAddress></ram:BuyerTradeParty><ram:BuyerOrderReferencedDocument><ram:IssuerAssignedID>PO-2003</ram:IssuerAssignedID></ram:BuyerOrderReferencedDocument></ram:ApplicableHeaderTradeAgreement><ram:ApplicableHeaderTradeDelivery/>
+<ram:ApplicableHeaderTradeSettlement><ram:InvoiceCurrencyCode>EUR</ram:InvoiceCurrencyCode><ram:ApplicableTradeTax><ram:CalculatedAmount>946.20</ram:CalculatedAmount><ram:TypeCode>VAT</ram:TypeCode><ram:BasisAmount>4980.00</ram:BasisAmount><ram:CategoryCode>S</ram:CategoryCode><ram:RateApplicablePercent>19</ram:RateApplicablePercent></ram:ApplicableTradeTax><ram:SpecifiedTradePaymentTerms><ram:DueDateDateTime><udt:DateTimeString format="102">20270116</udt:DateTimeString></ram:DueDateDateTime></ram:SpecifiedTradePaymentTerms><ram:SpecifiedTradeSettlementHeaderMonetarySummation><ram:LineTotalAmount>4980.00</ram:LineTotalAmount><ram:TaxBasisTotalAmount>4980.00</ram:TaxBasisTotalAmount><ram:TaxTotalAmount currencyID="EUR">946.20</ram:TaxTotalAmount><ram:GrandTotalAmount>5926.20</ram:GrandTotalAmount><ram:DuePayableAmount>5926.20</ram:DuePayableAmount></ram:SpecifiedTradeSettlementHeaderMonetarySummation></ram:ApplicableHeaderTradeSettlement></rsm:SupplyChainTradeTransaction></rsm:CrossIndustryInvoice>
+endstream
+endobj
+10 0 obj
+<<
+/Type /Filespec
+/F (factur\055x\056xml)
+/EF <<
+/F 9 0 R
+>>
+>>
+endobj
+11 0 obj
+<<
+/EmbeddedFiles 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Names [ (factur\055x\056xml) 10 0 R ]
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000097 00000 n 
+0000000156 00000 n 
+0000000355 00000 n 
+0000001348 00000 n 
+0000001389 00000 n 
+0000001496 00000 n 
+0000001608 00000 n 
+0000001897 00000 n 
+0000005673 00000 n 
+0000005754 00000 n 
+0000005798 00000 n 
+trailer
+<<
+/Size 13
+/Root 1 0 R
+/Info 8 0 R
+/ID [ <b0267b47138796ac8a8d8766f3136892> <b0267b47138796ac8a8d8766f3136892> ]
+>>
+startxref
+5859
+%%EOF

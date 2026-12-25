@@ -36,7 +36,8 @@ class ExtractedInvoice(BaseModel):
     due_date: Optional[str] = None
     currency: str = "USD"
     line_items: list[LineItem] = Field(default_factory=list)
-    subtotal: Optional[float] = None
+    subtotal: Optional[float] = Field(default=None, description="Net total before tax")
+    adjustments: float = Field(default=0.0, description="Document-level charges minus discounts, part of the net total; 0 if none")
     tax_rate: Optional[float] = Field(default=None, description="e.g. 0.08 for 8%")
     tax_amount: Optional[float] = None
     total: Optional[float] = None
@@ -77,6 +78,8 @@ class InvoiceState(TypedDict, total=False):
     raw_text: str
     ocr_lines: list[str]
     ocr_confidence: float
+    source_format: str  # "UBL" / "CII" / "ZUGFeRD (CII)" for structured e-invoices, absent otherwise
+    visible_text: str  # what a person sees on a ZUGFeRD PDF, compared with the XML inside
 
     doc_type: DocType
     vendor_name: Optional[str]

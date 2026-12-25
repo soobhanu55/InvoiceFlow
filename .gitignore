@@ -17,3 +17,9 @@ coverage.xml
 
 .claude/
 data/*.jsonl
+
+.venv/
+deploy/.terraform/
+*.tfstate*
+web/node_modules/
+web/dist/

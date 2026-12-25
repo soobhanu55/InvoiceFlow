@@ -23,7 +23,7 @@ MAX_TRACES = 200
 
 # USD per 1M tokens (input, output): published list prices when this was written; override with
 # LLM_PRICES_JSON='{"model": [in, out]}'. A model that is not listed is left unpriced rather than guessed.
-PRICES: dict[str, tuple[float, float]] = {"heuristic": (0.0, 0.0), "gpt-4o-mini": (0.15, 0.60), "llama-3.3-70b-versatile": (0.59, 0.79)}
+PRICES: dict[str, tuple[float, float]] = {"heuristic": (0.0, 0.0), "gpt-4o-mini": (0.15, 0.60), "gpt-4.1-mini": (0.40, 1.60), "llama-3.3-70b-versatile": (0.59, 0.79)}
 
 _invoice_id: contextvars.ContextVar[str | None] = contextvars.ContextVar("invoice_id", default=None)
 

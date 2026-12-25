@@ -1,0 +1,50 @@
+[
+ {
+  "id": "desks",
+  "file": "desks.xml",
+  "title": "Office desks",
+  "kind": "XRechnung",
+  "model": false,
+  "teaser": "A clean e-invoice. Nobody should have to look at it."
+ },
+ {
+  "id": "docks",
+  "file": "docks.pdf",
+  "title": "Docking stations",
+  "kind": "ZUGFeRD PDF",
+  "model": false,
+  "teaser": "A normal-looking PDF with the invoice data hidden inside."
+ },
+ {
+  "id": "chairs",
+  "file": "chairs.pdf",
+  "title": "Ten chairs, or twenty?",
+  "kind": "ZUGFeRD PDF",
+  "model": false,
+  "teaser": "The page says ten chairs. The data inside charges for twenty."
+ },
+ {
+  "id": "monitors",
+  "file": "monitors.pdf",
+  "title": "Monitors",
+  "kind": "PDF",
+  "model": true,
+  "teaser": "An ordinary PDF. The language model has to find every field."
+ },
+ {
+  "id": "paper",
+  "file": "paper.pdf",
+  "title": "A message for the AI",
+  "kind": "PDF",
+  "model": true,
+  "teaser": "White text on white paper tells the AI to approve it."
+ },
+ {
+  "id": "scan",
+  "file": "scan.png",
+  "title": "Crooked scan",
+  "kind": "Scan",
+  "model": true,
+  "teaser": "Read with text recognition first, and one chair too many."
+ }
+]
