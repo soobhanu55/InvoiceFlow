@@ -137,7 +137,7 @@ export function App() {
           <p>From 1 January 2027, companies in Germany with a turnover above EUR 800,000 must send e-invoices to other companies. This demo reads both common formats. For a legal conformity check, use the <a href="https://github.com/itplr-kosit/validator">official validator</a>. The companies and orders here are made up.</p>
         </section>
       </main>
-      <footer>Built by Bhanu Prakash with LangGraph, FastAPI and React, running on Azure. <a href={`${API}/docs`}>API</a> · <a href={REPO}>Code</a>. No cookies, no tracking.</footer>
+      <footer><a href="https://bhanu-prakash-portfolio-one.vercel.app/impressum.html">Impressum</a> · Built by Bhanu Prakash with LangGraph, FastAPI and React, running on Azure. <a href={`${API}/docs`}>API</a> · <a href={REPO}>Code</a>. No cookies, no tracking.</footer>
     </div>
   );
 }
